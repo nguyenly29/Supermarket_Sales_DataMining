@@ -1,0 +1,20 @@
+paths:
+  raw_data: "../data/raw/train.csv"
+  processed_data: "../data/processed/processed_data.csv"
+
+data_cleaning:
+  date_columns: ['Order Date', 'Ship Date']
+  fill_na_cols: {'Postal Code': 0}
+
+association_rules:
+  min_support: 0.01
+  metric: "lift"
+  min_threshold: 1.0
+
+clustering:
+  n_clusters: 4
+  random_state: 42
+
+models:
+  test_size: 0.2
+  rf_estimators: 100

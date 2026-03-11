@@ -1,0 +1,7 @@
+# Bỏ qua dữ liệu (Dữ liệu nặng không được commit)
+data/raw/*.csv
+data/processed/*.csv
+
+# Bỏ qua các file cấu hình của hệ thống và cache
+__pycache__/
+*.pyc
